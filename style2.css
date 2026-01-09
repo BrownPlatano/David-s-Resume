@@ -1,0 +1,27 @@
+.project-card{
+background:white;
+border-radius: 12px;
+padding: 20px;
+box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+transition: transform 0.3s ease, box-shadow 0.3s;
+}
+.project-card:hover {
+transform: translateY(-100px);
+box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+cursor:pointer;
+}
+
+.cta-button{
+background: linear-gradient(#6366f1, #a855f7);
+color:white;
+padding: 12px 24px;
+border: none;
+border-radius: 8px;
+
+font-weight: bold;
+transition: 0.2s;
+}
+.cta-button:hover{
+filter: brightness(1.2);
+transform:scale(1.05);
+}
